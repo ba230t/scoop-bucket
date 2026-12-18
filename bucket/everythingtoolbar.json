@@ -1,9 +1,9 @@
 {
     "homepage": "https://github.com/stnkl/EverythingToolbar",
-    "version": "3.5.1",
-    "url": "https://github.com/stnkl/EverythingToolbar/archive/refs/tags/3.5.1.zip",
+    "version": "3.6.0",
+    "url": "https://github.com/stnkl/EverythingToolbar/archive/refs/tags/3.6.0.zip",
     "notes": "Enable EverythingToolbar via the context menu of the taskbar.",
-    "hash": "65bb5e42fd077afa65fd34a36aabe6417dd908fc0ad85ae85e322ffb2011850f",
+    "hash": "1ccb8f68fa38ac5743845cdd7cc163df36991f21b62355e351f6376a17823945",
     "depends": "extras/everything",
     "checkver": "github",
     "pre_install": "if (-not (is_admin)) { error 'Administrator privileges are needed for installation'; break }",
